@@ -1,0 +1,9 @@
+*{
+  margin: 0;
+}
+
+body{
+  height: 100vh;
+  background-color: linear-gradient(rgb(207, 160, 198));
+  font-family: "poppins";
+}
